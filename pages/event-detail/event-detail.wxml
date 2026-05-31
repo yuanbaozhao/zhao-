@@ -1,0 +1,45 @@
+<view class="container" wx:if="{{eventInfo}}">
+  <image class="detail-cover" src="{{eventInfo.cover}}" mode="aspectFill" />
+  <view class="card">
+    <view class="row title-row">
+      <view class="detail-title">{{eventInfo.title}}</view>
+      <text class="tag tag-{{eventInfo.statusType}}">{{eventInfo.status}}</text>
+    </view>
+    <view class="subtle">{{eventInfo.description}}</view>
+  </view>
+
+  <view class="card info-card">
+    <view class="section-title">线下信息</view>
+    <view>活动时间：{{eventInfo.date}}</view>
+    <view>活动地点：{{eventInfo.location}}</view>
+    <view>报名截止：{{eventInfo.deadline}}</view>
+    <view>活动客服：{{eventInfo.contact}}</view>
+  </view>
+
+  <view class="card">
+    <view class="section-title">报名与投票规则</view>
+    <view wx:for="{{eventInfo.rules}}" wx:key="*this" class="rule">{{index + 1}}. {{item}}</view>
+  </view>
+
+  <view class="card form-card">
+    <view class="section-title">快速报名</view>
+    <input value="{{form.name}}" data-field="name" bindinput="updateForm" placeholder="请输入姓名" />
+    <input value="{{form.phone}}" data-field="phone" bindinput="updateForm" placeholder="请输入手机号" type="number" />
+    <input value="{{form.program}}" data-field="program" bindinput="updateForm" placeholder="节目名称，例如 合唱《我和我的祖国》" />
+    <button class="primary-btn" bindtap="submitRegistration">{{isRegistered ? '已报名，查看记录' : '提交报名'}}</button>
+  </view>
+
+  <view class="card" wx:if="{{ranking.length}}">
+    <view class="section-title">当前拉票榜</view>
+    <block wx:for="{{ranking}}" wx:key="id">
+      <view class="rank-row">
+        <view class="rank-num">{{index + 1}}</view>
+        <view class="rank-main">
+          <view>{{item.name}} · {{item.program}}</view>
+          <view class="subtle">{{item.votes}} 票</view>
+        </view>
+        <button class="secondary-btn vote-btn" data-id="{{item.id}}" bindtap="vote">投票</button>
+      </view>
+    </block>
+  </view>
+</view>

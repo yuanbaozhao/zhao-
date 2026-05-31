@@ -1,0 +1,28 @@
+<view class="container">
+  <view class="points-card">
+    <view>当前积分</view>
+    <view class="points">{{points}}</view>
+    <view>等级：银龄达人 · 可兑换活动礼品</view>
+  </view>
+
+  <view class="card">
+    <view class="section-title">积分怎么得</view>
+    <view class="tip">报名活动 +100</view>
+    <view class="tip">每日签到 +20</view>
+    <view class="tip">帮亲友投票 +10</view>
+    <view class="tip">线下到场 +200</view>
+  </view>
+
+  <view class="card">
+    <view class="section-title">积分明细</view>
+    <block wx:for="{{records}}" wx:key="id">
+      <view class="record-row">
+        <view>
+          <view class="record-title">{{item.title}}</view>
+          <view class="subtle">{{item.time}}</view>
+        </view>
+        <view class="record-value">+{{item.value}}</view>
+      </view>
+    </block>
+  </view>
+</view>

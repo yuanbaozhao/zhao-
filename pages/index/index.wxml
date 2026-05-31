@@ -1,0 +1,38 @@
+<view class="container">
+  <view class="hero card">
+    <view class="hello">{{greeting}}</view>
+    <view class="hero-title">报名演出、亲友拉票、积分奖励一站完成</view>
+    <view class="hero-desc">大字清晰、流程简单，支持家属帮助长辈操作。</view>
+    <button class="primary-btn" bindtap="goEvents">我要报名活动</button>
+  </view>
+
+  <view class="quick-grid">
+    <view class="quick-card" bindtap="goEvents"><text class="quick-icon">🎤</text><text>活动报名</text></view>
+    <view class="quick-card" bindtap="goRanking"><text class="quick-icon">❤️</text><text>帮TA拉票</text></view>
+    <view class="quick-card" bindtap="goRanking"><text class="quick-icon">🏆</text><text>查看排名</text></view>
+    <view class="quick-card" bindtap="goPoints"><text class="quick-icon">🎁</text><text>我的积分</text></view>
+  </view>
+
+  <view class="section-title">推荐活动</view>
+  <block wx:for="{{events}}" wx:key="id">
+    <view class="card event-card" data-id="{{item.id}}" bindtap="openDetail">
+      <image class="cover" src="{{item.cover}}" mode="aspectFill" />
+      <view class="event-info">
+        <view class="row">
+          <view class="event-title">{{item.title}}</view>
+          <text class="tag tag-{{item.statusType}}">{{item.status}}</text>
+        </view>
+        <view class="subtle">{{item.date}} · {{item.location}}</view>
+        <view class="progress-wrap">
+          <view class="progress" style="width: {{item.progress}}%"></view>
+        </view>
+        <view class="subtle">已报名 {{item.registered}} / {{item.quota}} 人</view>
+      </view>
+    </view>
+  </block>
+
+  <view class="card notice">
+    <view class="section-title">安全提醒</view>
+    <view>平台不会要求转账、充值或提供银行卡密码。如遇可疑信息，请先联系活动客服。</view>
+  </view>
+</view>

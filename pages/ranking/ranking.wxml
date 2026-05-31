@@ -1,0 +1,30 @@
+<view class="container">
+  <view class="card board-head">
+    <view class="section-title">社区金嗓子拉票榜</view>
+    <view class="subtle">榜单每 5 分钟更新一次，活动结束后锁定排名。</view>
+  </view>
+
+  <view class="podium">
+    <block wx:for="{{topThree}}" wx:key="id">
+      <view class="podium-card place-{{index + 1}}">
+        <view class="medal">{{index + 1}}</view>
+        <view class="name">{{item.name}}</view>
+        <view class="subtle">{{item.program}}</view>
+        <view class="votes">{{item.votes}}票</view>
+      </view>
+    </block>
+  </view>
+
+  <view class="card">
+    <block wx:for="{{ranking}}" wx:key="id">
+      <view class="rank-row">
+        <view class="rank-num">{{index + 1}}</view>
+        <view class="rank-main">
+          <view>{{item.name}}</view>
+          <view class="subtle">{{item.program}} · 奖励 {{item.reward}} 积分</view>
+        </view>
+        <view class="vote-count">{{item.votes}}票</view>
+      </view>
+    </block>
+  </view>
+</view>

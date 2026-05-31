@@ -1,0 +1,12 @@
+.board-head { background: #fff4e8; }
+.podium { display: flex; gap: 14rpx; margin-bottom: 24rpx; }
+.podium-card { background: #fff; border-radius: 26rpx; box-shadow: 0 10rpx 30rpx rgba(130, 82, 51, 0.08); flex: 1; padding: 24rpx 12rpx; text-align: center; }
+.medal { background: #f5b53f; border-radius: 50%; color: #fff; display: inline-flex; font-weight: 800; height: 58rpx; align-items: center; justify-content: center; width: 58rpx; }
+.name { font-size: 30rpx; font-weight: 800; margin-top: 12rpx; }
+.votes { color: #e95d3c; font-size: 32rpx; font-weight: 800; margin-top: 8rpx; }
+.place-1 { transform: translateY(-12rpx); }
+.rank-row { align-items: center; border-bottom: 2rpx solid #f6eee8; display: flex; gap: 18rpx; padding: 22rpx 0; }
+.rank-row:last-child { border-bottom: 0; }
+.rank-num { color: #e95d3c; font-size: 34rpx; font-weight: 900; width: 52rpx; }
+.rank-main { flex: 1; font-weight: 800; }
+.vote-count { color: #c44528; font-weight: 800; }

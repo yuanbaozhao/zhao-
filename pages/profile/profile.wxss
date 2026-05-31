@@ -1,0 +1,11 @@
+.profile-head { align-items: center; display: flex; gap: 24rpx; }
+.avatar { align-items: center; background: #e95d3c; border-radius: 50%; color: #fff; display: flex; font-size: 44rpx; font-weight: 900; height: 96rpx; justify-content: center; width: 96rpx; }
+.name { font-size: 40rpx; font-weight: 900; }
+.stats { display: flex; justify-content: space-around; text-align: center; }
+.stats view { display: flex; flex-direction: column; }
+.num { color: #e95d3c; font-size: 42rpx; font-weight: 900; }
+.my-row { align-items: center; border-bottom: 2rpx solid #f6eee8; display: flex; justify-content: space-between; padding: 22rpx 0; }
+.my-row:last-child { border-bottom: 0; }
+.row-title { font-weight: 800; max-width: 420rpx; }
+.help-card view:not(.section-title) { margin-top: 14rpx; }
+.warn { background: #fff0e8; border-radius: 18rpx; color: #b33a22; padding: 18rpx; }

@@ -1,0 +1,36 @@
+<view class="container">
+  <view class="card profile-head">
+    <view class="avatar">张</view>
+    <view>
+      <view class="name">张阿姨</view>
+      <view class="subtle">手机号 138****6688 · 银龄达人</view>
+    </view>
+  </view>
+
+  <view class="card stats">
+    <view><text class="num">{{registeredCount}}</text><text>已报名</text></view>
+    <view><text class="num">{{votedCount}}</text><text>已投票</text></view>
+    <view><text class="num">{{points}}</text><text>积分</text></view>
+  </view>
+
+  <view class="card">
+    <view class="section-title">我的报名</view>
+    <block wx:for="{{myEvents}}" wx:key="id">
+      <view class="my-row">
+        <view>
+          <view class="row-title">{{item.title}}</view>
+          <view class="subtle">{{item.date}} · {{item.location}}</view>
+        </view>
+        <text class="tag tag-{{item.statusType}}">{{item.status}}</text>
+      </view>
+    </block>
+    <view wx:if="{{!myEvents.length}}" class="subtle">还没有报名记录，去活动页看看吧。</view>
+  </view>
+
+  <view class="card help-card">
+    <view class="section-title">家属代操作与客服</view>
+    <view>如长辈不会操作，家属可代为报名并留下真实联系电话。</view>
+    <view>客服电话：400-100-6688</view>
+    <view class="warn">防诈骗提醒：活动不会要求转账、充值或索要银行卡密码。</view>
+  </view>
+</view>

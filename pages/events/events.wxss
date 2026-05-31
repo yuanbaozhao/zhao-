@@ -1,0 +1,6 @@
+.filter { display: flex; gap: 14rpx; padding: 16rpx; }
+.filter-item { background: #f7eee8; border-radius: 999rpx; color: #7a6a60; flex: 1; font-size: 28rpx; padding: 18rpx 0; text-align: center; }
+.filter-item.active { background: #e95d3c; color: #fff; font-weight: 700; }
+.event-title { font-size: 38rpx; font-weight: 800; max-width: 460rpx; }
+.list-card .subtle { margin-top: 12rpx; }
+.actions { margin-top: 24rpx; }

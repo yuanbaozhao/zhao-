@@ -1,0 +1,16 @@
+{
+  "description": "银龄演出活动小程序 MVP",
+  "packOptions": { "ignore": [] },
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": true
+  },
+  "compileType": "miniprogram",
+  "libVersion": "3.8.11",
+  "appid": "touristappid",
+  "projectname": "senior-activity-miniapp",
+  "condition": {}
+}

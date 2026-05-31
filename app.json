@@ -1,0 +1,31 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/events/events",
+    "pages/event-detail/event-detail",
+    "pages/ranking/ranking",
+    "pages/points/points",
+    "pages/profile/profile"
+  ],
+  "window": {
+    "navigationBarTitleText": "银龄活动",
+    "navigationBarBackgroundColor": "#E95D3C",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#FFF8F1"
+  },
+  "tabBar": {
+    "color": "#7A6A60",
+    "selectedColor": "#E95D3C",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "black",
+    "list": [
+      { "pagePath": "pages/index/index", "text": "首页" },
+      { "pagePath": "pages/events/events", "text": "活动" },
+      { "pagePath": "pages/ranking/ranking", "text": "排行" },
+      { "pagePath": "pages/points/points", "text": "积分" },
+      { "pagePath": "pages/profile/profile", "text": "我的" }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

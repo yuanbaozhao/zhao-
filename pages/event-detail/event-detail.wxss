@@ -1,0 +1,10 @@
+.detail-cover { height: 330rpx; width: 100%; }
+.detail-title { font-size: 44rpx; font-weight: 800; max-width: 470rpx; }
+.title-row { align-items: flex-start; }
+.info-card view:not(.section-title), .rule { margin-top: 12rpx; }
+.form-card input { background: #fff8f1; border: 2rpx solid #f0dfd2; border-radius: 18rpx; font-size: 32rpx; margin-bottom: 18rpx; min-height: 86rpx; padding: 0 22rpx; }
+.rank-row { align-items: center; border-bottom: 2rpx solid #f6eee8; display: flex; gap: 18rpx; padding: 20rpx 0; }
+.rank-row:last-child { border-bottom: 0; }
+.rank-num { align-items: center; background: #e95d3c; border-radius: 50%; color: #fff; display: flex; font-weight: 800; height: 58rpx; justify-content: center; width: 58rpx; }
+.rank-main { flex: 1; font-weight: 700; }
+.vote-btn { font-size: 28rpx; min-height: 70rpx; padding: 0 24rpx; }

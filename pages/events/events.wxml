@@ -1,0 +1,23 @@
+<view class="container">
+  <view class="section-title">选择活动</view>
+  <view class="filter card">
+    <block wx:for="{{filters}}" wx:key="key">
+      <view class="filter-item {{activeFilter === item.key ? 'active' : ''}}" data-key="{{item.key}}" bindtap="changeFilter">{{item.label}}</view>
+    </block>
+  </view>
+
+  <block wx:for="{{filteredEvents}}" wx:key="id">
+    <view class="card list-card">
+      <view class="row">
+        <view class="event-title">{{item.title}}</view>
+        <text class="tag tag-{{item.statusType}}">{{item.status}}</text>
+      </view>
+      <view class="subtle">时间：{{item.date}}</view>
+      <view class="subtle">地点：{{item.location}}</view>
+      <view class="subtle">报名：{{item.registered}} / {{item.quota}} 人，截止 {{item.deadline}}</view>
+      <view class="actions">
+        <button class="primary-btn" data-id="{{item.id}}" bindtap="openDetail">查看并报名</button>
+      </view>
+    </view>
+  </block>
+</view>
